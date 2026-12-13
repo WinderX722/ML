@@ -1,0 +1,4 @@
+row_id,probability_cancellation,risk_level,risk_label,risk_label_en,predicted_cancellation,decision_threshold,predicted_adr,adr_needs_review
+DEMO-001,0.2876712328767123,2,ต่ำ,Low,0,0.42499999999999993,99.88800318368538,False
+DEMO-002,0.518348623853211,3,ปานกลาง,Moderate,1,0.42499999999999993,116.28107074932481,False
+DEMO-003,0.17708333333333334,1,ต่ำมาก,Very low,0,0.42499999999999993,116.82162280302133,False

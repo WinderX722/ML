@@ -1,0 +1,4 @@
+row_id,hotel_type,lead_time,arrival_date_month,arrival_date_week_number,arrival_date_day_of_month,stays_in_weekend_nights,stays_in_week_nights,adults,children,babies,meal,country,market_segment,distribution_channel,is_repeated_guest,previous_cancellations,previous_bookings_not_canceled,reserved_room_type,deposit_type,agent,company,customer_type
+DEMO-001,City Hotel,30,July,28,10,1,2,2,0,0,BB,THA,Online TA,TA/TO,0,0,0,A,No Deposit,9,40,Transient
+DEMO-002,City Hotel,90,July,28,10,1,2,2,0,0,BB,THA,Online TA,TA/TO,0,0,0,A,No Deposit,9,,Transient
+DEMO-003,City Hotel,100,July,28,10,1,2,2,0,0,BB,THA,Online TA,TA/TO,0,0,0,A,No Deposit,,,Transient

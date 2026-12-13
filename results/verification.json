@@ -1,0 +1,9 @@
+{
+  "linear_matches_sklearn": true,
+  "isotonic_max_error": 0.0,
+  "kernel_max_error": 3.397282455352979e-14,
+  "logistic_mean_probability_error": 0.0006386496328779425,
+  "elm_synthetic_mse": 0.05862818622025619,
+  "metrics_match_sklearn": true,
+  "unseen_and_missing_handled_without_refitting": true
+}

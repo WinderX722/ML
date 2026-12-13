@@ -1,0 +1,10 @@
+{
+  "frozen_predictions_match": true,
+  "id_int_float_string_invariant": true,
+  "fit_uses_canonical_ids": true,
+  "invalid_inputs_rejected": true,
+  "risk_boundaries_correct": true,
+  "missing_values_supported": true,
+  "adr_flags_correct": true,
+  "checked_test_rows": 23878
+}

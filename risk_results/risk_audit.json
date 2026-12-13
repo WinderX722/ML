@@ -1,0 +1,10 @@
+{
+  "method": "Frozen binary model + fixed five equal-width probability bands",
+  "calibration_fitted": true,
+  "test_n": 23878,
+  "brier_score": 0.12222240745857571,
+  "baseline_brier_score": 0.23321023103184685,
+  "ece_10_equal_width": 0.014602323721549789,
+  "observed_rates_monotonic": true,
+  "note": "Descriptive audit on previously examined test set. No threshold/model/calibrator selected from these outcomes. Wilson intervals assume independent records; no booking/customer ID is available."
+}

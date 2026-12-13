@@ -1,0 +1,101 @@
+{
+  "regression": {
+    "model": "elm",
+    "feature_set": "top16",
+    "features": [
+      "reserved_room_type",
+      "agent",
+      "market_segment",
+      "children",
+      "adults",
+      "country",
+      "company",
+      "customer_type",
+      "distribution_channel",
+      "meal",
+      "is_repeated_guest",
+      "hotel_type",
+      "deposit_type",
+      "previous_bookings_not_canceled",
+      "stays_in_week_nights",
+      "previous_cancellations"
+    ],
+    "development_n": 95511,
+    "test_n": 23878,
+    "validation_mean": 44.02054223090403,
+    "test": {
+      "mae": 24.519526927975946,
+      "rmse": 34.80893623797374,
+      "r2": 0.477877392637436
+    },
+    "baseline_test": {
+      "mae": 36.44997105140642,
+      "rmse": 48.17362240143538,
+      "r2": -2.2113396400458285e-05
+    },
+    "diagnostic_test_adr_le1000": {
+      "mae": 24.519526927975946,
+      "rmse": 34.80893623797374,
+      "r2": 0.477877392637436
+    },
+    "negative_predictions": 77
+  },
+  "classification": {
+    "model": "rbf_krr",
+    "feature_set": "top16",
+    "features": [
+      "deposit_type",
+      "agent",
+      "country",
+      "lead_time",
+      "market_segment",
+      "distribution_channel",
+      "hotel_type",
+      "customer_type",
+      "company",
+      "previous_cancellations",
+      "is_repeated_guest",
+      "reserved_room_type",
+      "adults",
+      "previous_bookings_not_canceled",
+      "meal",
+      "babies"
+    ],
+    "development_n": 95512,
+    "test_n": 23878,
+    "base_fit_n": 76409,
+    "calibration_n": 9551,
+    "threshold_n": 9552,
+    "threshold": 0.42499999999999993,
+    "validation_mean": 0.7497209432981954,
+    "test": {
+      "accuracy": 0.8071027724265014,
+      "precision": 0.719115062545229,
+      "recall": 0.7864330130016959,
+      "specificity": 0.8192642852391405,
+      "f1": 0.751269035532995,
+      "auc": 0.8991531387683482,
+      "log_loss": 0.3701623145551397,
+      "tn": 12316,
+      "fp": 2717,
+      "fn": 1889,
+      "tp": 6956,
+      "brier_score": 0.12222240745857571
+    },
+    "baseline_test": {
+      "accuracy": 0.6295753413183683,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "f1": 0.0,
+      "auc": 0.5,
+      "log_loss": 0.6591813046506105,
+      "tn": 15033,
+      "fp": 0,
+      "fn": 8845,
+      "tp": 0
+    },
+    "calibration": "isotonic",
+    "test_status": "Previously examined historical test; excluded from all fitting and selection; results are descriptive reevaluation, not a pristine external test"
+  }
+}

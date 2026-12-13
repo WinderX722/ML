@@ -1,0 +1,56 @@
+{
+  "model": "Nystr\u00f6m RBF Kernel Ridge + isotonic calibration",
+  "primary_metric": "validation F1",
+  "kernel": {
+    "landmarks": 512,
+    "bandwidth_multiplier": 0.25,
+    "alpha": 0.1
+  },
+  "logistic": {
+    "lam": 0.0001,
+    "epochs": 30
+  },
+  "outer_seeds": [
+    11,
+    29,
+    47
+  ],
+  "inner_roles": {
+    "base_fit": 0.8,
+    "calibration": 0.1,
+    "threshold": 0.1
+  },
+  "threshold_grid": [
+    0.1,
+    0.125,
+    0.15,
+    0.175,
+    0.19999999999999998,
+    0.22499999999999998,
+    0.24999999999999997,
+    0.27499999999999997,
+    0.29999999999999993,
+    0.32499999999999996,
+    0.35,
+    0.3749999999999999,
+    0.3999999999999999,
+    0.42499999999999993,
+    0.44999999999999996,
+    0.47499999999999987,
+    0.4999999999999999,
+    0.5249999999999999,
+    0.5499999999999999,
+    0.5749999999999998,
+    0.5999999999999999
+  ],
+  "risk_cuts": [
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "calibration_method": "NumPy PAVA isotonic, linear interpolation",
+  "selection": "max mean outer validation F1 over two models and five feature sets",
+  "test_note": "Previously examined historical test; excluded from all fitting and selection; results are descriptive reevaluation, not a pristine external test",
+  "config_origin": "Fixed from prior development-only exploratory comparison; no additional hyperparameter search on test"
+}

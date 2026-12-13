@@ -1,0 +1,35 @@
+feature,decision,classification_selected,regression_selected
+hotel,แทนที่ด้วย hotel_type โดยแยกข้อความก่อนเครื่องหมาย -,False,False
+is_canceled,target ของ classification; ตัดจาก input ของ ADR,False,False
+lead_time,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,True,False
+arrival_date_year,ตัด: 2024 ทุกแถว ไม่มีความแปรปรวน,False,False
+arrival_date_month,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,False,False
+arrival_date_week_number,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,False,False
+arrival_date_day_of_month,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,False,False
+stays_in_weekend_nights,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,False,False
+stays_in_week_nights,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,False,True
+adults,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,True,True
+children,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,False,True
+babies,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,True,False
+meal,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,True,True
+country,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,True,True
+market_segment,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,True,True
+distribution_channel,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,True,True
+is_repeated_guest,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,True,True
+previous_cancellations,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,True,True
+previous_bookings_not_canceled,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,True,True
+reserved_room_type,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,True,True
+assigned_room_type,พักไว้: อาจจัดสรรหรือเปลี่ยนภายหลังจอง,False,False
+booking_changes,พักไว้: ค่าสะสมหลังการจอง,False,False
+deposit_type,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,True,True
+agent,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,True,True
+company,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,True,True
+days_in_waiting_list,พักไว้: อาจยังไม่ทราบจำนวนวัน ณ เวลาทำนาย,False,False
+customer_type,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,True,True
+adr,target ของ regression; ไม่ใช้ใน classification รอบนี้เพื่อใช้ candidate pool ร่วมกัน,False,False
+required_car_parking_spaces,พักไว้: ต้องยืนยันว่าเป็นคำขอแรกเริ่มหรือค่าปลายทาง,False,False
+total_of_special_requests,พักไว้: ต้องยืนยันว่าเป็นคำขอแรกเริ่มหรือค่าปลายทาง,False,False
+reservation_status,ตัด: เป็นผลลัพธ์หลังทราบการยกเลิก/เข้าพัก,False,False
+reservation_status_date,ตัด: วันที่สถานะปลายทาง ไม่พร้อมใช้เมื่อทำนาย,False,False
+city,พักไว้: ยังยืนยันที่มาของเมืองในชุด updated_2024 ไม่ได้,False,False
+hotel_type,candidate: สมมติว่าทราบ ณ เวลาเสนอราคา/รับการจอง ต้องยืนยัน data dictionary,True,True

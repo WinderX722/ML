@@ -1,0 +1,22 @@
+{
+  "dataset": "C:\\Users\\User\\Downloads\\Hotel_ML_Final_Package\\hotel_ml\\hotel_bookings_updated_2024.csv",
+  "manifest": "C:\\Users\\User\\Downloads\\Hotel_ML_Final_Package\\hotel_ml\\results\\split_manifest.csv",
+  "development_rows": 95512,
+  "negative_adr_treated_as_missing": 1,
+  "min_category_count": 50,
+  "category_counts_after_pooling": {
+    "hotel_type": 2,
+    "arrival_date_month": 12,
+    "meal": 5,
+    "country": 54,
+    "market_segment": 8,
+    "distribution_channel": 5,
+    "reserved_room_type": 9,
+    "deposit_type": 3,
+    "agent": 107,
+    "company": 17,
+    "customer_type": 4
+  },
+  "numeric_missing_policy": "pairwise deletion; no numeric imputation",
+  "note": "EDA scores may differ from feature ranking: different training subset and numeric missing handling."
+}

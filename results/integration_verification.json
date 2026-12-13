@@ -1,0 +1,22 @@
+{
+  "disjoint_roles_per_split": true,
+  "test_excluded_from_all_classification_fits": true,
+  "prediction_metrics_match_sklearn": true,
+  "adr_predictions_unchanged": true,
+  "candidate_pipelines": 60,
+  "production_classifier": "rbf_krr",
+  "calibration": "isotonic",
+  "threshold": 0.42499999999999993,
+  "source_sha256": {
+    "kernel_classifier.py": "7a031722d7bc6816bd96f7e1eef237dbeb67a36bc1d849a75126a215298eac34",
+    "classification_pipeline.py": "d9585bbc0a423840a5debad1cf677da045ca8258825455b81fcc0747f5dd3d24",
+    "build_diagnostics.py": "5f0e6a6ffa0c21e01247459e6dfa94026e4bc0c71a346c63f8be85a7c5594eeb",
+    "verify_models.py": "9e67b6eff752b716982cd145187b8dd2c6858b7d900c74df42a00dd46cc2873c",
+    "rebuild.py": "e8562426cbcae5cb474ec95d76764cb198d3e7239624fb3be1611d2747e91010",
+    "predict.py": "1353d09e040da28d7d8d994b300dfa2c5ce46b96a86906a15c6e2f1df1245c82",
+    "hotel_project.py": "57ab09bf5a4d5abf2591fbc03ef7305ff27a80adfd8d3163d29bdef544e57306",
+    "make_deliverables.py": "6da642dfd9adf81540312db976202a8a92ce4b353877d1481db88da5cac94a08",
+    "risk_levels.py": "cfaa3b63e736de583fdc520dbd00c3f8312af3cbf5a0a881eef71da16df3afa4",
+    "verify_inference.py": "5ac332e76a68082ebfce8d0b8eb18f62113a9dab57859de8299fba467a756c20"
+  }
+}
